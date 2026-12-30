@@ -1,0 +1,70 @@
+name: Update contribution snake
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 2 * * *'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/snake.yml'
+
+permissions: {}
+
+concurrency:
+  group: profile-snake
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - name: Generate contribution snake
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-snake.svg?palette=github-light&color_snake=%237c3aed
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=%2322d3ee
+      - name: Upload animations
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: snake
+          path: dist/*.svg
+          if-no-files-found: error
+          retention-days: 1
+
+  publish:
+    needs: generate
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 0
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: snake
+          path: ${{ runner.temp }}/snake
+      - name: Publish generated SVGs
+        shell: bash
+        run: |
+          if git show-ref --verify --quiet refs/remotes/origin/output; then
+            git switch --create output --track origin/output
+          else
+            git switch --orphan output
+          fi
+          cp "$RUNNER_TEMP/snake/github-snake.svg" .
+          cp "$RUNNER_TEMP/snake/github-snake-dark.svg" .
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add github-snake.svg github-snake-dark.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "Update contribution snake"
+            git push origin HEAD:output
+          fi
