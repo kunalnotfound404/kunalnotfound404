@@ -1,53 +1,69 @@
-<h1 align="center">Hi 👋, I'm Kunal</h1>
+<div align="center">
 
-<h3 align="center">💻 Web Development Learner from India</h3>
+<img src="./assets/animated-header.svg" width="100%" alt="Kunal Pawar — CSE student, backend and Java DSA"/>
 
-<img align="right" alt="coding" width="400" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
+<a href="https://github.com/kunalnotfound404">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=22D3EE&center=true&vCenter=true&width=600&lines=Hello%2C+world!+%F0%9F%91%8B;Building+backend+projects;Solving+DSA+in+Java;Learning+something+new+every+day" alt="Hello world! Building backend projects and solving Java DSA." />
+</a>
 
----
+[![GitHub](https://img.shields.io/badge/GitHub-kunalnotfound404-181717?style=for-the-badge&logo=github)](https://github.com/kunalnotfound404)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore%20my%20work-7C3AED?style=for-the-badge&logo=github)](https://github.com/kunalnotfound404/my-portfolio)
+[![Profile views](https://komarev.com/ghpvc/?username=kunalnotfound404&style=for-the-badge&color=0891b2)](https://github.com/kunalnotfound404)
 
-🌱 Currently Learning:
-- Django
-- React
-- Generative AI
+</div>
 
-💡 Skills:
-- HTML
-- CSS
-- JavaScript
-- Python
+## About me
 
-📫 Connect with me:
-- GitHub: https://github.com/kunalkiet
+I'm a Computer Science student at KIET, India. I enjoy building web applications and learning how reliable software works behind the scenes.
 
----
+- Currently focusing on **Java, DSA, JavaScript and backend development**.
+- Learning more about **Node.js, Express, MongoDB, React and generative AI**.
+- Working on problem-solving, practical projects and placement preparation.
 
-## 🚀 Languages and Tools
+## Tech stack
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=html,css,js,python,django,react,vscode,git,github" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,js,python,html,css,react,nodejs,express,mongodb,django,git,github,vscode&perline=7" alt="Java, JavaScript, Python, HTML, CSS, React, Node.js, Express, MongoDB, Django, Git, GitHub and VS Code"/>
 </p>
 
----
+## Featured projects
 
-## 📊 GitHub Stats
+| Project | Explore |
+|---|---|
+| Rent-wise — Rental platform project | [Repository](https://github.com/kunalnotfound404/Rent-wise) |
+| Smart Interview | [Repository](https://github.com/kunalnotfound404/Smart_Interview) |
+| Portfolio | [Repository](https://github.com/kunalnotfound404/my-portfolio) |
+| Java DSA and LeetCode practice | [Repository](https://github.com/kunalnotfound404/my-leetcode) |
 
-![Kunal's GitHub stats](https://github-readme-stats.vercel.app/api?username=kunalkiet&show_icons=true&theme=tokyonight)
+## GitHub dashboard
 
----
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=kunalnotfound404&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;rank_icon=github" alt="GitHub statistics"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kunalnotfound404&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" alt="Most-used languages"/>
+</div>
 
-## 🔥 Top Languages
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=kunalnotfound404&amp;theme=tokyonight&amp;hide_border=true" alt="Contribution streak"/>
+</p>
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=kunalkiet&layout=compact&theme=tokyonight)
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=kunalnotfound404&amp;theme=tokyo-night&amp;hide_border=true" alt="GitHub contribution activity graph"/>
+</p>
 
----
+## Contribution snake 🐍
 
-## 🐍 Contribution Snake
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kunalnotfound404/kunalnotfound404/output/github-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kunalnotfound404/kunalnotfound404/output/github-snake.svg"/>
+  <img width="100%" src="https://raw.githubusercontent.com/kunalnotfound404/kunalnotfound404/output/github-snake.svg" alt="Animated snake generated from my GitHub contributions"/>
+</picture>
 
-![snake gif](https://github.com/Platane/snk/raw/output/github-contribution-grid-snake.svg)
+[![Snake workflow](https://github.com/kunalnotfound404/kunalnotfound404/actions/workflows/snake.yml/badge.svg)](https://github.com/kunalnotfound404/kunalnotfound404/actions/workflows/snake.yml)
 
----
+<div align="center">
 
-## ⚡ Fun Fact
+**One problem at a time. One commit at a time.**
 
-🚀 I love building websites and learning new technologies!
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:22d3ee,50:6366f1,100:9333ea&amp;height=100&amp;section=footer&amp;animation=fadeIn" alt="Neon gradient wave footer"/>
+
+</div>
